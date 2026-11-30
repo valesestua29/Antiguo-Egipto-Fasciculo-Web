@@ -4,6 +4,12 @@ Una experiencia editorial digital e interactiva dedicada a explorar la historia,
 
 Este proyecto transforma el contenido de un fascículo educativo en una experiencia web que combina investigación histórica, diseño visual y recursos interactivos. A través de un recorrido organizado en capítulos, propone acercarse a la cultura egipcia, su relación con el Nilo, sus expresiones artísticas y arquitectónicas, y sus creencias religiosas y funerarias.
 
+## Demo
+
+Podes ver una demo en vivo de este proyecto aquí: [Fasciculo-Web]([https://valesestua29.github.io/Serenfolia-Web/](https://valesestua29.github.io/Antiguo-Egipto-Fasciculo-Web/))
+
+## Características
+
 ## Contenido
 
 El recorrido está organizado en tres capítulos:
