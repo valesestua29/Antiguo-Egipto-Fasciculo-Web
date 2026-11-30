@@ -6,7 +6,7 @@ Este proyecto transforma el contenido de un fascículo educativo en una experien
 
 ## Demo
 
-Podes ver una demo en vivo de este proyecto aquí: [Fasciculo-Web]([https://valesestua29.github.io/Serenfolia-Web/](https://valesestua29.github.io/Antiguo-Egipto-Fasciculo-Web/))
+Podes ver una demo en vivo de este proyecto aquí: [Fasciculo-Web](https://valesestua29.github.io/Antiguo-Egipto-Fasciculo-Web/).
 
 ## Características
 
